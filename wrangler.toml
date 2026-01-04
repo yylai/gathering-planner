@@ -1,0 +1,13 @@
+name = "gathering-planner"
+compatibility_date = "2025-01-01"
+pages_build_output_dir = "dist"
+
+# D1 Database Configuration
+# After creating your D1 database with `wrangler d1 create gathering-planner`,
+# copy the database_id from the output and replace the placeholder below
+[[d1_databases]]
+binding = "DB"
+database_name = "gathering-planner"
+database_id = "7140af54-fe08-43ec-a5bd-bc46be05bb4c"
+# Migrations directory - wrangler will automatically apply migrations in dev mode
+migrations_dir = "migrations"

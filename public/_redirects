@@ -1,0 +1,4 @@
+# SPA fallback - all routes should serve index.html for client-side routing
+# Explicitly handle index.html to prevent infinite loop
+/index.html /index.html 200
+/* /index.html 200

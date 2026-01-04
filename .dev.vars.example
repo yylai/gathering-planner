@@ -1,0 +1,9 @@
+# Cloudflare Workers Local Development Environment Variables
+# Copy this file to .dev.vars and fill in your values
+
+# The shared password that all participants use to access the app
+EVENT_ACCESS_PASSWORD=changeme
+
+# Secret for signing session cookies (use a long random string)
+# Generate with: openssl rand -base64 32
+EVENT_SESSION_SECRET=your-random-secret-string-here
